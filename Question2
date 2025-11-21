@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main() {
+    int arr[] = {12, 5, 9, -4, 7, 0};
+    int n = sizeof(arr) / sizeof(arr[0]);
+
+    int min = arr[0]; // assume first element is minimum
+
+    for (int i = 1; i < n; i++) {
+        if (arr[i] < min) {
+            min = arr[i];  // update when a smaller value is found
+        }
+    }
+
+    printf("Minimum value in the array = %d\n", min);
+    return 0;
+}
+
+
+# output
+Minimum value in the array = -4
